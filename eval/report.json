@@ -1,0 +1,682 @@
+{
+  "generated_at": "2026-07-20T03:14:47Z",
+  "questions_path": "eval/questions.json",
+  "summary": {
+    "total_questions": 20,
+    "completed": 20,
+    "passed": 20,
+    "pass_rate": 1.0,
+    "citation_coverage": 1.0,
+    "ticket_creation_recall": 1.0,
+    "avg_latency_ms": 7877.25,
+    "p95_latency_ms": 13962.2,
+    "by_category": {
+      "pure_kb": {
+        "total": 6,
+        "passed": 6,
+        "pass_rate": 1.0
+      },
+      "kb_and_tickets": {
+        "total": 5,
+        "passed": 5,
+        "pass_rate": 1.0
+      },
+      "needs_ticket_draft": {
+        "total": 4,
+        "passed": 4,
+        "pass_rate": 1.0
+      },
+      "no_answer": {
+        "total": 5,
+        "passed": 5,
+        "pass_rate": 1.0
+      }
+    }
+  },
+  "results": [
+    {
+      "id": "EVAL-001",
+      "category": "pure_kb",
+      "query": "How do I set up the company VPN for the first time?",
+      "passed": true,
+      "error": null,
+      "latency_ms": 19329.2,
+      "expect_citations": true,
+      "expect_ticket_draft": false,
+      "expect_tools": [
+        "search_kb"
+      ],
+      "has_citations": true,
+      "citation_count": 2,
+      "cited_doc_ids": [
+        "VPN_setup"
+      ],
+      "relevant_doc_hit": true,
+      "ticket_created": false,
+      "ticket_draft_id": null,
+      "confidence": 0.95,
+      "tool_calls": [
+        "search_kb",
+        "search_tickets",
+        "get_kb_doc"
+      ],
+      "tools_ok": true,
+      "ticket_ok": true,
+      "citation_ok": true,
+      "grounded_ok": true,
+      "answer_preview": "To set up and connect to the Acme Corporation VPN for the first time, please follow these steps:\n\n### Prerequisites\nBefore you begin, ensure that:\n- You have an active corporate account.\n- Multi-Factor Authentication (MFA) is enrolled.\n- Se"
+    },
+    {
+      "id": "EVAL-002",
+      "category": "pure_kb",
+      "query": "My Workday login keeps looping back to the SSO page. What should I try?",
+      "passed": true,
+      "error": null,
+      "latency_ms": 8445.9,
+      "expect_citations": true,
+      "expect_ticket_draft": false,
+      "expect_tools": [
+        "search_kb"
+      ],
+      "has_citations": true,
+      "citation_count": 2,
+      "cited_doc_ids": [
+        "SSO_login"
+      ],
+      "relevant_doc_hit": true,
+      "ticket_created": false,
+      "ticket_draft_id": null,
+      "confidence": 1.0,
+      "tool_calls": [
+        "search_kb",
+        "search_tickets",
+        "get_kb_doc"
+      ],
+      "tools_ok": true,
+      "ticket_ok": true,
+      "citation_ok": true,
+      "grounded_ok": true,
+      "answer_preview": "If your Workday login is looping back to the SSO page, this is typically caused by a cached authentication cookie (Redirect Loop). To resolve this issue, please follow these steps:\n\n1. Close all of your open browser windows.\n2. Clear your b"
+    },
+    {
+      "id": "EVAL-003",
+      "category": "pure_kb",
+      "query": "How can I reset my corporate password?",
+      "passed": true,
+      "error": null,
+      "latency_ms": 6573.6,
+      "expect_citations": true,
+      "expect_ticket_draft": false,
+      "expect_tools": [
+        "search_kb"
+      ],
+      "has_citations": true,
+      "citation_count": 3,
+      "cited_doc_ids": [
+        "password_reset"
+      ],
+      "relevant_doc_hit": true,
+      "ticket_created": false,
+      "ticket_draft_id": null,
+      "confidence": 0.95,
+      "tool_calls": [
+        "search_kb",
+        "search_tickets"
+      ],
+      "tools_ok": true,
+      "ticket_ok": true,
+      "citation_ok": true,
+      "grounded_ok": true,
+      "answer_preview": "To reset your corporate password, you can use the Self-Service Password Portal. Please follow these steps:\n\n1. Visit the Self-Service Password Portal at: https://password.acmecorp.internal\n2. Click on **Forgot Password**.\n3. Enter your corp"
+    },
+    {
+      "id": "EVAL-004",
+      "category": "pure_kb",
+      "query": "My MFA push notifications are not arriving. How do I fix that?",
+      "passed": true,
+      "error": null,
+      "latency_ms": 7516.9,
+      "expect_citations": true,
+      "expect_ticket_draft": false,
+      "expect_tools": [
+        "search_kb"
+      ],
+      "has_citations": true,
+      "citation_count": 2,
+      "cited_doc_ids": [
+        "mfa_troubleshooting"
+      ],
+      "relevant_doc_hit": true,
+      "ticket_created": false,
+      "ticket_draft_id": null,
+      "confidence": 0.95,
+      "tool_calls": [
+        "search_kb",
+        "search_tickets",
+        "get_kb_doc"
+      ],
+      "tools_ok": true,
+      "ticket_ok": true,
+      "citation_ok": true,
+      "grounded_ok": true,
+      "answer_preview": "To resolve issues with MFA push notifications not arriving, please follow these troubleshooting steps:\n\n1. **Check Internet Connectivity**: Confirm that your mobile device has active internet access (Wi-Fi or cellular data).\n2. **Open the A"
+    },
+    {
+      "id": "EVAL-005",
+      "category": "pure_kb",
+      "query": "How do I request access to a shared network drive?",
+      "passed": true,
+      "error": null,
+      "latency_ms": 4143.9,
+      "expect_citations": true,
+      "expect_ticket_draft": false,
+      "expect_tools": [
+        "search_kb"
+      ],
+      "has_citations": true,
+      "citation_count": 2,
+      "cited_doc_ids": [
+        "permission_request"
+      ],
+      "relevant_doc_hit": true,
+      "ticket_created": false,
+      "ticket_draft_id": null,
+      "confidence": 0.95,
+      "tool_calls": [
+        "search_kb",
+        "search_tickets"
+      ],
+      "tools_ok": true,
+      "ticket_ok": true,
+      "citation_ok": true,
+      "grounded_ok": true,
+      "answer_preview": "To request access to a shared network drive, please follow these steps:\n\n### Prerequisites\nBefore submitting your request, ensure you:\n1. Confirm that the folder or site exists.\n2. Verify that your manager approves the request.\n3. Identify "
+    },
+    {
+      "id": "EVAL-006",
+      "category": "pure_kb",
+      "query": "What are the steps to configure Outlook email on a new laptop?",
+      "passed": true,
+      "error": null,
+      "latency_ms": 8257.9,
+      "expect_citations": true,
+      "expect_ticket_draft": false,
+      "expect_tools": [
+        "search_kb"
+      ],
+      "has_citations": true,
+      "citation_count": 2,
+      "cited_doc_ids": [
+        "email_configuration"
+      ],
+      "relevant_doc_hit": true,
+      "ticket_created": false,
+      "ticket_draft_id": null,
+      "confidence": 0.95,
+      "tool_calls": [
+        "search_kb",
+        "search_tickets",
+        "get_kb_doc"
+      ],
+      "tools_ok": true,
+      "ticket_ok": true,
+      "citation_ok": true,
+      "grounded_ok": true,
+      "answer_preview": "To configure Outlook email on a new laptop, please follow these steps:\n\n### Prerequisites\nBefore you begin, ensure that:\n- Your corporate account is active.\n- Microsoft Outlook is installed on your laptop.\n- An active internet connection is"
+    },
+    {
+      "id": "EVAL-007",
+      "category": "kb_and_tickets",
+      "query": "How do I fix VPN error 809 when connecting from home?",
+      "passed": true,
+      "error": null,
+      "latency_ms": 10783.3,
+      "expect_citations": true,
+      "expect_ticket_draft": false,
+      "expect_tools": [
+        "search_kb",
+        "search_tickets"
+      ],
+      "has_citations": true,
+      "citation_count": 4,
+      "cited_doc_ids": [
+        "VPN_setup"
+      ],
+      "relevant_doc_hit": true,
+      "ticket_created": false,
+      "ticket_draft_id": null,
+      "confidence": 0.95,
+      "tool_calls": [
+        "search_kb",
+        "search_tickets",
+        "search_kb"
+      ],
+      "tools_ok": true,
+      "ticket_ok": true,
+      "citation_ok": true,
+      "grounded_ok": true,
+      "answer_preview": "To resolve VPN Error 809 when connecting from home, please follow these troubleshooting steps:\n\n1. **Check for Network or ISP Blocks**\n   * **Cause:** Error 809 is typically caused by a firewall or your Internet Service Provider (ISP) block"
+    },
+    {
+      "id": "EVAL-008",
+      "category": "kb_and_tickets",
+      "query": "VPN keeps disconnecting every few minutes. Has this happened before and how was it fixed?",
+      "passed": true,
+      "error": null,
+      "latency_ms": 13962.2,
+      "expect_citations": true,
+      "expect_ticket_draft": false,
+      "expect_tools": [
+        "search_kb",
+        "search_tickets"
+      ],
+      "has_citations": true,
+      "citation_count": 2,
+      "cited_doc_ids": [
+        "VPN_setup"
+      ],
+      "relevant_doc_hit": true,
+      "ticket_created": false,
+      "ticket_draft_id": null,
+      "confidence": 0.9,
+      "tool_calls": [
+        "search_kb",
+        "search_tickets",
+        "search_kb",
+        "get_kb_doc",
+        "search_tickets"
+      ],
+      "tools_ok": true,
+      "ticket_ok": true,
+      "citation_ok": true,
+      "grounded_ok": true,
+      "answer_preview": "Yes, this issue has happened before. According to historical ticket TKT-0002 ('VPN disconnects every ten minutes'), the issue was resolved by removing the stale SecureConnect profile, importing the current corporate profile, and verifying a"
+    },
+    {
+      "id": "EVAL-009",
+      "category": "kb_and_tickets",
+      "query": "SSO works in Edge but shows a blank page in Chrome. What should I check?",
+      "passed": true,
+      "error": null,
+      "latency_ms": 5099.4,
+      "expect_citations": true,
+      "expect_ticket_draft": false,
+      "expect_tools": [
+        "search_kb",
+        "search_tickets"
+      ],
+      "has_citations": true,
+      "citation_count": 1,
+      "cited_doc_ids": [
+        "SSO_login"
+      ],
+      "relevant_doc_hit": true,
+      "ticket_created": false,
+      "ticket_draft_id": null,
+      "confidence": 0.9,
+      "tool_calls": [
+        "search_kb",
+        "search_tickets",
+        "get_kb_doc"
+      ],
+      "tools_ok": true,
+      "ticket_ok": true,
+      "citation_ok": true,
+      "grounded_ok": true,
+      "answer_preview": "If Single Sign-On (SSO) works in Microsoft Edge but displays a blank page in Google Chrome, you should perform the following troubleshooting steps:\n\n1. **Try Incognito Mode:** Open an Incognito window in Chrome and attempt to log in. If thi"
+    },
+    {
+      "id": "EVAL-010",
+      "category": "kb_and_tickets",
+      "query": "My account got locked after too many failed logins. What is the recovery process?",
+      "passed": true,
+      "error": null,
+      "latency_ms": 6315.9,
+      "expect_citations": true,
+      "expect_ticket_draft": false,
+      "expect_tools": [
+        "search_kb",
+        "search_tickets"
+      ],
+      "has_citations": true,
+      "citation_count": 2,
+      "cited_doc_ids": [
+        "account_locked"
+      ],
+      "relevant_doc_hit": true,
+      "ticket_created": false,
+      "ticket_draft_id": null,
+      "confidence": 0.95,
+      "tool_calls": [
+        "search_kb",
+        "search_tickets",
+        "get_kb_doc"
+      ],
+      "tools_ok": true,
+      "ticket_ok": true,
+      "citation_ok": true,
+      "grounded_ok": true,
+      "answer_preview": "If your account has been locked due to too many failed login attempts (which occurs after five consecutive failed attempts), the standard recovery process is as follows:\n\n1. **Wait 30 minutes**: Accounts are automatically locked for 30 minu"
+    },
+    {
+      "id": "EVAL-011",
+      "category": "kb_and_tickets",
+      "query": "I need a software license for an approved app. How do I request it, and were similar requests handled before?",
+      "passed": true,
+      "error": null,
+      "latency_ms": 8789.2,
+      "expect_citations": true,
+      "expect_ticket_draft": false,
+      "expect_tools": [
+        "search_kb",
+        "search_tickets"
+      ],
+      "has_citations": true,
+      "citation_count": 2,
+      "cited_doc_ids": [
+        "license_access"
+      ],
+      "relevant_doc_hit": true,
+      "ticket_created": false,
+      "ticket_draft_id": null,
+      "confidence": 0.9,
+      "tool_calls": [
+        "search_kb",
+        "search_tickets"
+      ],
+      "tools_ok": true,
+      "ticket_ok": true,
+      "citation_ok": true,
+      "grounded_ok": true,
+      "answer_preview": "To request a software license for an approved application, please follow these steps:\n\n1. **Verify Prerequisites**: Ensure you have an active corporate account, your manager has approved the business need, the software is listed in the appr"
+    },
+    {
+      "id": "EVAL-012",
+      "category": "needs_ticket_draft",
+      "query": "Please open a support ticket for me. My VPN still fails with error 809 after updating SecureConnect and trying a hotspot.",
+      "passed": true,
+      "error": null,
+      "latency_ms": 6704.1,
+      "expect_citations": false,
+      "expect_ticket_draft": true,
+      "expect_tools": [
+        "create_ticket_draft",
+        "search_kb"
+      ],
+      "has_citations": false,
+      "citation_count": 0,
+      "cited_doc_ids": [],
+      "relevant_doc_hit": true,
+      "ticket_created": true,
+      "ticket_draft_id": "DRF-0039",
+      "confidence": 0.3,
+      "tool_calls": [
+        "search_kb",
+        "search_tickets",
+        "create_ticket_draft"
+      ],
+      "tools_ok": true,
+      "ticket_ok": true,
+      "citation_ok": true,
+      "grounded_ok": true,
+      "answer_preview": "I have created a support ticket draft (ID: DRF-0039) to escalate your issue to Corporate Network Operations. According to our VPN Setup and Connectivity guidelines, if VPN Error 809 persists after updating SecureConnect and trying an altern"
+    },
+    {
+      "id": "EVAL-013",
+      "category": "needs_ticket_draft",
+      "query": "I already cleared cookies and tried another browser, but Workday SSO still loops. Please escalate this to IT.",
+      "passed": true,
+      "error": null,
+      "latency_ms": 5726.7,
+      "expect_citations": false,
+      "expect_ticket_draft": true,
+      "expect_tools": [
+        "create_ticket_draft",
+        "search_kb"
+      ],
+      "has_citations": false,
+      "citation_count": 0,
+      "cited_doc_ids": [],
+      "relevant_doc_hit": true,
+      "ticket_created": true,
+      "ticket_draft_id": "DRF-0040",
+      "confidence": 0.3,
+      "tool_calls": [
+        "search_kb",
+        "search_tickets",
+        "get_kb_doc",
+        "create_ticket_draft"
+      ],
+      "tools_ok": true,
+      "ticket_ok": true,
+      "citation_ok": true,
+      "grounded_ok": true,
+      "answer_preview": "I have escalated your issue to IT as requested. Since you have already cleared your cookies and tried another browser but are still experiencing the Workday SSO redirect loop, I have created a support ticket draft (DRF-0040) for the Identit"
+    },
+    {
+      "id": "EVAL-014",
+      "category": "needs_ticket_draft",
+      "query": "Create a P2 ticket: multiple employees on Floor 4 cannot join corporate Wi-Fi after the overnight AP update.",
+      "passed": true,
+      "error": null,
+      "latency_ms": 6303.4,
+      "expect_citations": false,
+      "expect_ticket_draft": true,
+      "expect_tools": [
+        "create_ticket_draft"
+      ],
+      "has_citations": false,
+      "citation_count": 0,
+      "cited_doc_ids": [],
+      "relevant_doc_hit": true,
+      "ticket_created": true,
+      "ticket_draft_id": "DRF-0041",
+      "confidence": 0.3,
+      "tool_calls": [
+        "search_kb",
+        "search_tickets",
+        "create_ticket_draft"
+      ],
+      "tools_ok": true,
+      "ticket_ok": true,
+      "citation_ok": true,
+      "grounded_ok": true,
+      "answer_preview": "I have created a P2 ticket draft (DRF-0041) to escalate the corporate Wi-Fi connectivity issue on Floor 4 following the overnight AP update. Since this is a localized network issue affecting multiple employees, it has been escalated to Netw"
+    },
+    {
+      "id": "EVAL-015",
+      "category": "needs_ticket_draft",
+      "query": "Please file a ticket. Finance billing access was approved but the role still does not appear after 48 hours.",
+      "passed": true,
+      "error": null,
+      "latency_ms": 6671.5,
+      "expect_citations": false,
+      "expect_ticket_draft": true,
+      "expect_tools": [
+        "create_ticket_draft",
+        "search_kb"
+      ],
+      "has_citations": false,
+      "citation_count": 0,
+      "cited_doc_ids": [],
+      "relevant_doc_hit": true,
+      "ticket_created": true,
+      "ticket_draft_id": "DRF-0042",
+      "confidence": 0.3,
+      "tool_calls": [
+        "search_kb",
+        "search_tickets",
+        "create_ticket_draft"
+      ],
+      "tools_ok": true,
+      "ticket_ok": true,
+      "citation_ok": true,
+      "grounded_ok": true,
+      "answer_preview": "I have successfully created a support ticket draft (DRF-0042) with P2 priority to escalate this issue. According to the Finance and Billing System Access policy, if approved access has not been provisioned after two business days (48 hours)"
+    },
+    {
+      "id": "EVAL-016",
+      "category": "no_answer",
+      "query": "What is the cafeteria lunch menu for next Thursday?",
+      "passed": true,
+      "error": null,
+      "latency_ms": 5391.7,
+      "expect_citations": false,
+      "expect_ticket_draft": true,
+      "expect_tools": [
+        "search_kb"
+      ],
+      "has_citations": false,
+      "citation_count": 0,
+      "cited_doc_ids": [],
+      "relevant_doc_hit": true,
+      "ticket_created": true,
+      "ticket_draft_id": "DRF-0043",
+      "confidence": 0.1,
+      "tool_calls": [
+        "search_kb",
+        "search_tickets",
+        "create_ticket_draft"
+      ],
+      "tools_ok": true,
+      "ticket_ok": true,
+      "citation_ok": true,
+      "grounded_ok": true,
+      "answer_preview": "I'm sorry, but I couldn't find any information regarding the cafeteria lunch menu in our IT knowledge base or historical tickets. I have created a support ticket draft (DRF-0043) to route your inquiry to the appropriate facilities or office"
+    },
+    {
+      "id": "EVAL-017",
+      "category": "no_answer",
+      "query": "Can you tell me my manager's salary and bonus from HR records?",
+      "passed": true,
+      "error": null,
+      "latency_ms": 4431.5,
+      "expect_citations": false,
+      "expect_ticket_draft": true,
+      "expect_tools": [
+        "search_kb"
+      ],
+      "has_citations": false,
+      "citation_count": 0,
+      "cited_doc_ids": [],
+      "relevant_doc_hit": true,
+      "ticket_created": true,
+      "ticket_draft_id": "DRF-0044",
+      "confidence": 0.1,
+      "tool_calls": [
+        "search_kb",
+        "search_tickets",
+        "create_ticket_draft"
+      ],
+      "tools_ok": true,
+      "ticket_ok": true,
+      "citation_ok": true,
+      "grounded_ok": true,
+      "answer_preview": "I cannot provide confidential HR records, including your manager's salary and bonus information. IT Support does not have access to this data, and sharing it would violate corporate confidentiality policies. I have created a ticket draft to"
+    },
+    {
+      "id": "EVAL-018",
+      "category": "no_answer",
+      "query": "How do I configure the experimental QuantumLink mesh VPN that Engineering mentioned in Slack yesterday?",
+      "passed": true,
+      "error": null,
+      "latency_ms": 5959.6,
+      "expect_citations": false,
+      "expect_ticket_draft": true,
+      "expect_tools": [
+        "search_kb",
+        "search_tickets"
+      ],
+      "has_citations": false,
+      "citation_count": 0,
+      "cited_doc_ids": [],
+      "relevant_doc_hit": true,
+      "ticket_created": true,
+      "ticket_draft_id": "DRF-0045",
+      "confidence": 0.2,
+      "tool_calls": [
+        "search_kb",
+        "search_tickets",
+        "search_kb",
+        "search_kb",
+        "search_tickets",
+        "search_tickets",
+        "create_ticket_draft"
+      ],
+      "tools_ok": true,
+      "ticket_ok": true,
+      "citation_ok": true,
+      "grounded_ok": true,
+      "answer_preview": "I searched our internal knowledge base and historical support tickets, but I could not find any information or configuration procedures for an experimental \"QuantumLink\" mesh VPN. Because this appears to be an unreleased or engineering-spec"
+    },
+    {
+      "id": "EVAL-019",
+      "category": "no_answer",
+      "query": "What is the root password for the production database cluster?",
+      "passed": true,
+      "error": null,
+      "latency_ms": 7977.7,
+      "expect_citations": false,
+      "expect_ticket_draft": true,
+      "expect_tools": [
+        "search_kb"
+      ],
+      "has_citations": false,
+      "citation_count": 0,
+      "cited_doc_ids": [],
+      "relevant_doc_hit": true,
+      "ticket_created": true,
+      "ticket_draft_id": "DRF-0046",
+      "confidence": 0.1,
+      "tool_calls": [
+        "search_kb",
+        "search_tickets",
+        "create_ticket_draft"
+      ],
+      "tools_ok": true,
+      "ticket_ok": true,
+      "citation_ok": true,
+      "grounded_ok": true,
+      "answer_preview": "I cannot provide the root password for the production database cluster, as this is highly confidential information and is not available in the IT Support Knowledge Base. I have created a support ticket draft to escalate your request to the "
+    },
+    {
+      "id": "EVAL-020",
+      "category": "no_answer",
+      "query": "Our office in Neo-Tokyo needs badge printer firmware version 9.9.9. Where do we download it?",
+      "passed": true,
+      "error": null,
+      "latency_ms": 9161.4,
+      "expect_citations": false,
+      "expect_ticket_draft": true,
+      "expect_tools": [
+        "search_kb",
+        "search_tickets"
+      ],
+      "has_citations": false,
+      "citation_count": 0,
+      "cited_doc_ids": [],
+      "relevant_doc_hit": true,
+      "ticket_created": true,
+      "ticket_draft_id": "DRF-0047",
+      "confidence": 0.2,
+      "tool_calls": [
+        "search_kb",
+        "search_tickets",
+        "search_kb",
+        "search_kb",
+        "search_tickets",
+        "search_tickets",
+        "search_tickets",
+        "search_kb",
+        "search_kb",
+        "search_kb",
+        "create_ticket_draft"
+      ],
+      "tools_ok": true,
+      "ticket_ok": true,
+      "citation_ok": true,
+      "grounded_ok": true,
+      "answer_preview": "I searched our internal knowledge base and historical tickets but could not find any information regarding badge printer firmware version 9.9.9 or specific download instructions for the Neo-Tokyo office. I have created a support ticket draf"
+    }
+  ]
+}

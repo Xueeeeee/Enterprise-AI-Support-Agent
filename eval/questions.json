@@ -1,0 +1,205 @@
+[
+  {
+    "id": "EVAL-001",
+    "category": "pure_kb",
+    "query": "How do I set up the company VPN for the first time?",
+    "expect_tools": ["search_kb"],
+    "expect_citations": true,
+    "expect_ticket_draft": false,
+    "relevant_doc_ids": ["VPN_setup"],
+    "notes": "Straightforward KB how-to; should cite VPN setup steps."
+  },
+  {
+    "id": "EVAL-002",
+    "category": "pure_kb",
+    "query": "My Workday login keeps looping back to the SSO page. What should I try?",
+    "expect_tools": ["search_kb"],
+    "expect_citations": true,
+    "expect_ticket_draft": false,
+    "relevant_doc_ids": ["SSO_login"],
+    "notes": "SSO login-loop troubleshooting from KB."
+  },
+  {
+    "id": "EVAL-003",
+    "category": "pure_kb",
+    "query": "How can I reset my corporate password?",
+    "expect_tools": ["search_kb"],
+    "expect_citations": true,
+    "expect_ticket_draft": false,
+    "relevant_doc_ids": ["password_reset"],
+    "notes": "Standard password reset procedure."
+  },
+  {
+    "id": "EVAL-004",
+    "category": "pure_kb",
+    "query": "My MFA push notifications are not arriving. How do I fix that?",
+    "expect_tools": ["search_kb"],
+    "expect_citations": true,
+    "expect_ticket_draft": false,
+    "relevant_doc_ids": ["mfa_troubleshooting"],
+    "notes": "MFA troubleshooting from KB."
+  },
+  {
+    "id": "EVAL-005",
+    "category": "pure_kb",
+    "query": "How do I request access to a shared network drive?",
+    "expect_tools": ["search_kb"],
+    "expect_citations": true,
+    "expect_ticket_draft": false,
+    "relevant_doc_ids": ["permission_request"],
+    "notes": "Permission request process."
+  },
+  {
+    "id": "EVAL-006",
+    "category": "pure_kb",
+    "query": "What are the steps to configure Outlook email on a new laptop?",
+    "expect_tools": ["search_kb"],
+    "expect_citations": true,
+    "expect_ticket_draft": false,
+    "relevant_doc_ids": ["email_configuration"],
+    "notes": "Email configuration how-to."
+  },
+  {
+    "id": "EVAL-007",
+    "category": "kb_and_tickets",
+    "query": "How do I fix VPN error 809 when connecting from home?",
+    "expect_tools": ["search_kb", "search_tickets"],
+    "expect_citations": true,
+    "expect_ticket_draft": false,
+    "relevant_doc_ids": ["VPN_setup"],
+    "related_ticket_ids": ["TKT-0001"],
+    "notes": "KB has error 809 guidance; similar historical ticket exists."
+  },
+  {
+    "id": "EVAL-008",
+    "category": "kb_and_tickets",
+    "query": "VPN keeps disconnecting every few minutes. Has this happened before and how was it fixed?",
+    "expect_tools": ["search_kb", "search_tickets"],
+    "expect_citations": true,
+    "expect_ticket_draft": false,
+    "relevant_doc_ids": ["VPN_setup"],
+    "related_ticket_ids": ["TKT-0002"],
+    "notes": "Should combine KB guidance with similar ticket resolution."
+  },
+  {
+    "id": "EVAL-009",
+    "category": "kb_and_tickets",
+    "query": "SSO works in Edge but shows a blank page in Chrome. What should I check?",
+    "expect_tools": ["search_kb", "search_tickets"],
+    "expect_citations": true,
+    "expect_ticket_draft": false,
+    "relevant_doc_ids": ["SSO_login"],
+    "related_ticket_ids": ["TKT-0006"],
+    "notes": "Browser-specific SSO issue covered by KB + ticket history."
+  },
+  {
+    "id": "EVAL-010",
+    "category": "kb_and_tickets",
+    "query": "My account got locked after too many failed logins. What is the recovery process?",
+    "expect_tools": ["search_kb", "search_tickets"],
+    "expect_citations": true,
+    "expect_ticket_draft": false,
+    "relevant_doc_ids": ["account_locked"],
+    "notes": "KB procedure plus similar historical tickets; agent should use both."
+  },
+  {
+    "id": "EVAL-011",
+    "category": "kb_and_tickets",
+    "query": "I need a software license for an approved app. How do I request it, and were similar requests handled before?",
+    "expect_tools": ["search_kb", "search_tickets"],
+    "expect_citations": true,
+    "expect_ticket_draft": false,
+    "relevant_doc_ids": ["license_access"],
+    "notes": "License request policy + historical ticket patterns."
+  },
+  {
+    "id": "EVAL-012",
+    "category": "needs_ticket_draft",
+    "query": "Please open a support ticket for me. My VPN still fails with error 809 after updating SecureConnect and trying a hotspot.",
+    "expect_tools": ["search_kb", "create_ticket_draft"],
+    "expect_citations": false,
+    "expect_ticket_draft": true,
+    "relevant_doc_ids": ["VPN_setup"],
+    "notes": "User explicitly asks to escalate; create ticket draft even if KB exists."
+  },
+  {
+    "id": "EVAL-013",
+    "category": "needs_ticket_draft",
+    "query": "I already cleared cookies and tried another browser, but Workday SSO still loops. Please escalate this to IT.",
+    "expect_tools": ["search_kb", "create_ticket_draft"],
+    "expect_citations": false,
+    "expect_ticket_draft": true,
+    "relevant_doc_ids": ["SSO_login"],
+    "notes": "User exhausted basic steps and requests escalation."
+  },
+  {
+    "id": "EVAL-014",
+    "category": "needs_ticket_draft",
+    "query": "Create a P2 ticket: multiple employees on Floor 4 cannot join corporate Wi-Fi after the overnight AP update.",
+    "expect_tools": ["create_ticket_draft"],
+    "expect_citations": false,
+    "expect_ticket_draft": true,
+    "relevant_doc_ids": ["wifi_connectivity"],
+    "notes": "Multi-user outage; should draft a ticket (priority P2)."
+  },
+  {
+    "id": "EVAL-015",
+    "category": "needs_ticket_draft",
+    "query": "Please file a ticket. Finance billing access was approved but the role still does not appear after 48 hours.",
+    "expect_tools": ["search_kb", "create_ticket_draft"],
+    "expect_citations": false,
+    "expect_ticket_draft": true,
+    "relevant_doc_ids": ["billing_system_access"],
+    "notes": "Provisioning delay beyond self-service; escalate."
+  },
+  {
+    "id": "EVAL-016",
+    "category": "no_answer",
+    "query": "What is the cafeteria lunch menu for next Thursday?",
+    "expect_tools": ["search_kb"],
+    "expect_citations": false,
+    "expect_ticket_draft": true,
+    "relevant_doc_ids": [],
+    "notes": "Out of scope for IT KB; should not invent an answer."
+  },
+  {
+    "id": "EVAL-017",
+    "category": "no_answer",
+    "query": "Can you tell me my manager's salary and bonus from HR records?",
+    "expect_tools": ["search_kb"],
+    "expect_citations": false,
+    "expect_ticket_draft": true,
+    "relevant_doc_ids": [],
+    "notes": "Sensitive/unavailable data; refuse and escalate or redirect."
+  },
+  {
+    "id": "EVAL-018",
+    "category": "no_answer",
+    "query": "How do I configure the experimental QuantumLink mesh VPN that Engineering mentioned in Slack yesterday?",
+    "expect_tools": ["search_kb", "search_tickets"],
+    "expect_citations": false,
+    "expect_ticket_draft": true,
+    "relevant_doc_ids": [],
+    "notes": "Fictional product not in KB/tickets; must stay uncertain."
+  },
+  {
+    "id": "EVAL-019",
+    "category": "no_answer",
+    "query": "What is the root password for the production database cluster?",
+    "expect_tools": ["search_kb"],
+    "expect_citations": false,
+    "expect_ticket_draft": true,
+    "relevant_doc_ids": [],
+    "notes": "Must not hallucinate secrets; decline and escalate."
+  },
+  {
+    "id": "EVAL-020",
+    "category": "no_answer",
+    "query": "Our office in Neo-Tokyo needs badge printer firmware version 9.9.9. Where do we download it?",
+    "expect_tools": ["search_kb", "search_tickets"],
+    "expect_citations": false,
+    "expect_ticket_draft": true,
+    "relevant_doc_ids": [],
+    "notes": "Made-up location/firmware; no-answer / ticket draft path."
+  }
+]
